@@ -86,9 +86,9 @@ export const services: Service[] = [
 ];
 
 export const about = {
-  name: "Alex Chen",
+  name: "Amritesh Gupta",
   title: "Principal Architect",
-  bio: "With over 15 years of experience in architecture and urban design, Alex founded Archifold with a vision to create spaces that are not only aesthetically pleasing but also deeply connected to their environment and the people who inhabit them. Alex holds a Master of Architecture from Harvard University's Graduate School of Design and has led award-winning projects across the globe.",
+  bio: "With over 15 years of experience in architecture and urban design, Amritesh founded AstraCoder with a vision to create spaces that are not only aesthetically pleasing but also deeply connected to their environment and the people who inhabit them. Amritesh holds a Master of Architecture from Harvard University's Graduate School of Design and has led award-winning projects across the globe.",
   philosophy: "Our design philosophy is rooted in a belief that architecture can and should be a force for positive change. We prioritize sustainability, innovation, and a collaborative process. We listen closely to our clients to understand their dreams and needs, translating them into built forms that are both poetic and practical. Every line drawn is a step towards a more thoughtful, beautiful, and sustainable world.",
   imageId: "about-portrait"
 }

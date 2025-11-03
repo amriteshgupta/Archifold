@@ -2,7 +2,7 @@ import { Card, CardHeader, CardTitle, CardDescription, CardContent } from '@/com
 import { services } from '@/lib/data';
 
 export const metadata = {
-  title: 'Services | Archifold',
+  title: 'Services | AstraCoder',
   description: 'Learn about the architectural services we offer to bring your vision to life.',
 };
 

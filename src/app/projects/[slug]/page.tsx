@@ -26,7 +26,7 @@ export async function generateMetadata({ params }: ProjectPageProps) {
   }
 
   return {
-    title: `${project.title} | Archifold`,
+    title: `${project.title} | AstraCoder`,
     description: project.description,
   };
 }

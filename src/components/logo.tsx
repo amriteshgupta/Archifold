@@ -6,7 +6,7 @@ const Logo = () => {
     <Link href="/" className="flex items-center gap-2">
       <Building className="h-7 w-7 text-primary" />
       <span className="font-headline text-2xl font-bold tracking-tight">
-        Archifold
+        AstraCoder
       </span>
     </Link>
   );

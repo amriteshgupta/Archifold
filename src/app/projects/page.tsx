@@ -4,7 +4,7 @@ import { Card, CardContent } from '@/components/ui/card';
 import { projects, getImage } from '@/lib/data';
 
 export const metadata = {
-  title: 'Projects | Archifold',
+  title: 'Projects | AstraCoder',
   description: 'Explore a portfolio of visionary architectural projects.',
 };
 

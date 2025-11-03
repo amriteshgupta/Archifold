@@ -6,9 +6,14 @@ const Footer = () => {
       <div className="container py-8">
         <div className="flex flex-col md:flex-row justify-between items-center gap-6">
           <Logo />
-          <p className="text-sm text-muted-foreground">
-            &copy; {new Date().getFullYear()} Archifold. All rights reserved.
-          </p>
+          <div className="text-center md:text-right">
+            <p className="text-sm text-muted-foreground">
+              &copy; {new Date().getFullYear()} AstraCoder. All rights reserved.
+            </p>
+            <p className="text-xs text-muted-foreground mt-1">
+              Created by AstraCoder as a demo to showcase.
+            </p>
+          </div>
         </div>
       </div>
     </footer>

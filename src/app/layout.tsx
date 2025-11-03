@@ -5,7 +5,7 @@ import Footer from '@/components/footer';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'Archifold',
+  title: 'AstraCoder',
   description: 'Modern animated portfolio for an architect.',
 };
 

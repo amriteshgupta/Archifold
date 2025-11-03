@@ -2,7 +2,7 @@ import Image from 'next/image';
 import { about, getImage } from '@/lib/data';
 
 export const metadata = {
-  title: 'About | Archifold',
+  title: 'About | AstraCoder',
   description: `Learn more about ${about.name}, our principal architect.`,
 };
 
