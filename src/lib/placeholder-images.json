@@ -1,3 +1,88 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-background",
+      "description": "Abstract architectural design",
+      "imageUrl": "https://images.unsplash.com/photo-1518436127045-3367819540bf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtb2Rlcm4lMjBhcmNoaXRlY3R1cmV8ZW58MHx8fHwxNzYyMDY5OTI2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern architecture"
+    },
+    {
+      "id": "project-1-featured",
+      "description": "Exterior view of a modern villa at dusk",
+      "imageUrl": "https://images.unsplash.com/photo-1628012209120-d9db7abf7eab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtb2Rlcm4lMjB2aWxsYXxlbnwwfHx8fDE3NjIxODM5Mzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern villa"
+    },
+    {
+      "id": "project-1-img-1",
+      "description": "Living room of the modern villa",
+      "imageUrl": "https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxsaXZpbmclMjByb29tfGVufDB8fHx8MTc2MjEyMzkyM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "living room"
+    },
+    {
+      "id": "project-1-img-2",
+      "description": "Poolside of the modern villa",
+      "imageUrl": "https://images.unsplash.com/photo-1760681556160-59d74d81a2e6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwb29sc2lkZSUyMHZpbGxhfGVufDB8fHx8MTc2MjE0NzE1Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "poolside villa"
+    },
+    {
+      "id": "project-1-img-3",
+      "description": "Bedroom of the modern villa",
+      "imageUrl": "https://images.unsplash.com/photo-1642541070065-3912f347e7c6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtb2Rlcm4lMjBiZWRyb29tfGVufDB8fHx8MTc2MjA5MzM3M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern bedroom"
+    },
+    {
+      "id": "project-2-featured",
+      "description": "Interior of a spacious urban loft",
+      "imageUrl": "https://images.unsplash.com/photo-1554782647-42840d3c766f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx1cmJhbiUyMGxvZnR8ZW58MHx8fHwxNzYyMDY2ODIyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "urban loft"
+    },
+    {
+      "id": "project-2-img-1",
+      "description": "Kitchen area of the urban loft",
+      "imageUrl": "https://images.unsplash.com/photo-1592506119503-c0b18879bd5a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtb2Rlcm4lMjBraXRjaGVufGVufDB8fHx8MTc2MjE3NzA5MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern kitchen"
+    },
+    {
+      "id": "project-2-img-2",
+      "description": "Exposed brick wall detail in the loft",
+      "imageUrl": "https://images.unsplash.com/photo-1605296862588-2858174c3e6e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxicmljayUyMHdhbGx8ZW58MHx8fHwxNzYyMTY0OTAwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "brick wall"
+    },
+    {
+      "id": "project-2-img-3",
+      "description": "View from the loft window",
+      "imageUrl": "https://images.unsplash.com/photo-1563219125-60d10ffe8877?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjaXR5JTIwdmlld3xlbnwwfHx8fDE3NjIwOTA4ODd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "city view"
+    },
+    {
+      "id": "project-3-featured",
+      "description": "Futuristic eco-tower against a blue sky",
+      "imageUrl": "https://images.unsplash.com/photo-1562096024-a3b5528ffcb2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxmdXR1cmlzdGljJTIwdG93ZXJ8ZW58MHx8fHwxNzYyMTc2OTU3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "futuristic tower"
+    },
+    {
+      "id": "project-3-img-1",
+      "description": "Vertical gardens on the eco-tower",
+      "imageUrl": "https://images.unsplash.com/photo-1604573152847-ca89d57dbb25?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx2ZXJ0aWNhbCUyMGdhcmRlbnxlbnwwfHx8fDE3NjIxODM5Mzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "vertical garden"
+    },
+    {
+      "id": "project-3-img-2",
+      "description": "Lobby of the eco-tower with natural light",
+      "imageUrl": "https://images.unsplash.com/photo-1605775024765-5f2c9c55fe4d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBsb2JieXxlbnwwfHx8fDE3NjIxMTI2NTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern lobby"
+    },
+    {
+      "id": "project-3-img-3",
+      "description": "Skybridge connecting parts of the tower",
+      "imageUrl": "https://images.unsplash.com/photo-1694445647392-91022adc31cf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxza3licmlkZ2V8ZW58MHx8fHwxNzYyMTgzOTM4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "skybridge"
+    },
+    {
+      "id": "about-portrait",
+      "description": "Portrait of the architect",
+      "imageUrl": "https://images.unsplash.com/photo-1566207259224-e498158bcff2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxhcmNoaXRlY3QlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjIxNzM5ODV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "architect portrait"
+    }
+  ]
 }
